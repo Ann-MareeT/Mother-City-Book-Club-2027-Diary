@@ -22,6 +22,7 @@
   --festival: #b02a79; --festival-bg: #fbe6f1; --festival-line: #e6a9cb;
   --leguin: #5a43b5; --leguin-bg: #ece8fa; --leguin-line: #c2b8ee;
   --other: #4b5a66; --other-bg: #e9edf0; --other-line: #bcc7cf;
+  --emezi: #1d57b8; --emezi-bg: #e3ecfa; --emezi-line: #aac4ec;
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -45,6 +46,7 @@
     --festival: #ff8fc8; --festival-bg: #36162a; --festival-line: #6a2d51;
     --leguin: #b4a9ff; --leguin-bg: #231f47; --leguin-line: #453f82;
     --other: #b9c4cd; --other-bg: #1f2a31; --other-line: #3d4b55;
+    --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
     color-scheme: dark;
   }
 }
@@ -67,6 +69,7 @@
   --festival: #ff8fc8; --festival-bg: #36162a; --festival-line: #6a2d51;
   --leguin: #b4a9ff; --leguin-bg: #231f47; --leguin-line: #453f82;
   --other: #b9c4cd; --other-bg: #1f2a31; --other-line: #3d4b55;
+  --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -139,6 +142,7 @@ ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: col
 .cat-festival { --cat: var(--festival); --cat-bg: var(--festival-bg); --cat-line: var(--festival-line); --cat-label: "Festival"; }
 .cat-leguin { --cat: var(--leguin); --cat-bg: var(--leguin-bg); --cat-line: var(--leguin-line); --cat-label: "Le Guin side quest"; }
 .cat-other { --cat: var(--other); --cat-bg: var(--other-bg); --cat-line: var(--other-line); --cat-label: "Other event"; }
+.cat-emezi { --cat: var(--emezi); --cat-bg: var(--emezi-bg); --cat-line: var(--emezi-line); --cat-label: "Emezi side quest"; }
 .mtg[class*="cat-"] .what::before {
   content: var(--cat-label); display: inline-block; margin: 0 6px 6px 0; padding: 1px 6px;
   border-radius: 4px; background: var(--cat); color: var(--on-cat);
@@ -172,6 +176,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
       <span class="key cat-nonfic">Nonfiction Faction</span>
       <span class="key cat-festival">Festivals</span>
       <span class="key cat-leguin">Le Guin side quest</span>
+      <span class="key cat-emezi">Emezi side quest</span>
       <span class="key cat-other">Other events</span>
     </div>
   </header>
@@ -263,6 +268,18 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="author">Book to be announced</p>
           <p class="host">Ibtisaam</p>
           <p class="venue tbc">To be confirmed</p>
+        </div>
+      </li>
+      <li class="mtg potential cat-emezi" data-end="2027-04-10">
+        <div class="when"><div class="day-line">Sat</div><div class="date-num">10</div></div>
+        <div class="what">
+          <span class="badge potential">Potential date</span>
+          <h3 class="title">World Benders</h3>
+          <p class="author">Akwaeke Emezi</p>
+          <p class="host">Ann-Maree</p>
+          <p class="time">Afternoon</p>
+          <p class="venue">Ann's home</p>
+          <p class="note">First meeting of the Akwaeke Emezi side quest. Date to be confirmed. Book to be announced.</p>
         </div>
       </li>
     </ul>
@@ -402,7 +419,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <span class="badge potential">Dates pending</span>
           <h3 class="title">The Communist Manifesto / Das Kapital</h3>
           <p class="author">Karl Marx</p>
-          <p class="host">Gabi (organiser and host)</p>
+          <p class="host">Gabi</p>
           <p class="note">Paired with a book binding session. Emma inspiring the bookbinding.</p>
         </div>
       </li>
@@ -442,6 +459,14 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="note">Next read is The Dispossessed, after The Left Hand of Darkness, with the Earthsea series to follow.</p>
         </div>
       </li>
+      <li class="mtg cat-emezi">
+        <div class="what">
+          <h3 class="title">World Benders</h3>
+          <p class="author">Akwaeke Emezi</p>
+          <p class="host">Ann-Maree</p>
+          <p class="note">WhatsApp group: World Benders. First meeting potentially Saturday afternoon, 10 April, at Ann's home.</p>
+        </div>
+      </li>
     </ul>
     <h2>Festivals</h2>
     <ul>
@@ -470,7 +495,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
     </ul>
   </main>
 
-  <footer>Last updated 24 November 2026. Books and venues for the later months will be added as they are chosen.</footer>
+  <footer>Last updated 30 November 2026. Books and venues for the later months will be added as they are chosen.</footer>
 </div>
 
 <script>
