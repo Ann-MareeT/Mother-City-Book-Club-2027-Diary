@@ -23,6 +23,8 @@
   --leguin: #5a43b5; --leguin-bg: #ece8fa; --leguin-line: #c2b8ee;
   --other: #4b5a66; --other-bg: #e9edf0; --other-line: #bcc7cf;
   --emezi: #1d57b8; --emezi-bg: #e3ecfa; --emezi-line: #aac4ec;
+  --culture: #c2410c; --culture-bg: #ffe6d9; --culture-line: #f4b496;
+  --dinner: #55700a; --dinner-bg: #eef4d2; --dinner-line: #cbdc8f;
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -47,6 +49,8 @@
     --leguin: #b4a9ff; --leguin-bg: #231f47; --leguin-line: #453f82;
     --other: #b9c4cd; --other-bg: #1f2a31; --other-line: #3d4b55;
     --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
+    --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
+    --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
     color-scheme: dark;
   }
 }
@@ -70,6 +74,8 @@
   --leguin: #b4a9ff; --leguin-bg: #231f47; --leguin-line: #453f82;
   --other: #b9c4cd; --other-bg: #1f2a31; --other-line: #3d4b55;
   --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
+  --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
+  --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -143,6 +149,8 @@ ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: col
 .cat-leguin { --cat: var(--leguin); --cat-bg: var(--leguin-bg); --cat-line: var(--leguin-line); --cat-label: "Le Guin side quest"; }
 .cat-other { --cat: var(--other); --cat-bg: var(--other-bg); --cat-line: var(--other-line); --cat-label: "Other event"; }
 .cat-emezi { --cat: var(--emezi); --cat-bg: var(--emezi-bg); --cat-line: var(--emezi-line); --cat-label: "Emezi side quest"; }
+.cat-culture { --cat: var(--culture); --cat-bg: var(--culture-bg); --cat-line: var(--culture-line); --cat-label: "Culture Club"; }
+.cat-dinner { --cat: var(--dinner); --cat-bg: var(--dinner-bg); --cat-line: var(--dinner-line); --cat-label: "Dinner club"; }
 .mtg[class*="cat-"] .what::before {
   content: var(--cat-label); display: inline-block; margin: 0 6px 6px 0; padding: 1px 6px;
   border-radius: 4px; background: var(--cat); color: var(--on-cat);
@@ -177,6 +185,8 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
       <span class="key cat-festival">Festivals</span>
       <span class="key cat-leguin">Le Guin side quest</span>
       <span class="key cat-emezi">Emezi side quest</span>
+      <span class="key cat-culture">Culture Club</span>
+      <span class="key cat-dinner">Dinner club</span>
       <span class="key cat-other">Other events</span>
     </div>
   </header>
@@ -192,6 +202,13 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="host">Ann-Maree</p>
           <p class="time">15h00</p>
           <p class="venue">Ann's home</p>
+        </div>
+      </li>
+      <li class="mtg cat-culture" data-end="2027-01-23">
+        <div class="when"><div class="day-line">Sat</div><div class="date-num">23</div></div>
+        <div class="what">
+          <h3 class="title">Cape Philharmonic</h3>
+          <p class="venue">Maynardville Open Air Theatre</p>
         </div>
       </li>
     </ul>
@@ -493,9 +510,29 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
         </div>
       </li>
     </ul>
+    <h2>MCBC Culture Club</h2>
+    <ul>
+      <li class="mtg cat-culture">
+        <div class="when"><div class="day-line">Jan, Sat</div><div class="date-num">23</div></div>
+        <div class="what">
+          <h3 class="title">Cape Philharmonic</h3>
+          <p class="venue">Maynardville Open Air Theatre</p>
+        </div>
+      </li>
+    </ul>
+
+    <h2>Just Hang Out Dinner Club</h2>
+    <ul>
+      <li class="mtg cat-dinner">
+        <div class="what">
+          <h3 class="title">Dates to be announced</h3>
+          <p class="note">No dinners are scheduled yet. Dates, hosts and venues will be added as they are planned.</p>
+        </div>
+      </li>
+    </ul>
   </main>
 
-  <footer>Last updated 30 November 2026. Books and venues for the later months will be added as they are chosen.</footer>
+  <footer>Last updated 1 December 2026. Books and venues for the later months will be added as they are chosen.</footer>
 </div>
 
 <script>
@@ -509,7 +546,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
       var end = el.getAttribute("data-end");
       if (end < today) {
         el.classList.add("past");
-      } else if (!nextDone && !el.classList.contains("potential") && !el.classList.contains("festival")) {
+      } else if (!nextDone && !el.classList.contains("potential") && !el.classList.contains("festival") && !el.classList.contains("cat-culture") && !el.classList.contains("cat-dinner")) {
         nextDone = true;
         el.classList.add("next");
         var b = document.createElement("span");
