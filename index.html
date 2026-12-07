@@ -142,6 +142,8 @@ ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: col
 .loc::before { content: "Location: "; color: var(--muted); }
 .accom { margin: 0 0 2px; color: var(--fg); }
 .accom::before { content: "Accommodation: "; color: var(--muted); }
+.org { margin: 0 0 2px; color: var(--fg); }
+.org::before { content: "Organised by: "; color: var(--muted); }
 .cat-official { --cat: var(--official); --cat-bg: var(--official-bg); --cat-line: var(--official-line); --cat-label: "Official read"; }
 .cat-classics { --cat: var(--classics); --cat-bg: var(--classics-bg); --cat-line: var(--classics-line); --cat-label: "Classics Society"; }
 .cat-nonfic { --cat: var(--nonfic); --cat-bg: var(--nonfic-bg); --cat-line: var(--nonfic-line); --cat-label: "Nonfiction Faction"; }
@@ -208,6 +210,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
         <div class="when"><div class="day-line">Sat</div><div class="date-num">23</div></div>
         <div class="what">
           <h3 class="title">Cape Philharmonic</h3>
+          <p class="org">Ann-Maree</p>
           <p class="venue">Maynardville Open Air Theatre</p>
         </div>
       </li>
@@ -223,6 +226,14 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="host">Ashleigh</p>
           <p class="venue">Maynardville</p>
           <p class="note">Witches' picnic before the production, to discuss the play.</p>
+        </div>
+      </li>
+      <li class="mtg cat-culture" data-end="2027-02-12">
+        <div class="when"><div class="day-line">Fri</div><div class="date-num">12</div></div>
+        <div class="what">
+          <h3 class="title">Swan Lake</h3>
+          <p class="org">Ann-Maree</p>
+          <p class="venue">Artscape</p>
         </div>
       </li>
       <li class="mtg cat-classics" data-end="2027-02-20">
@@ -516,7 +527,16 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
         <div class="when"><div class="day-line">Jan, Sat</div><div class="date-num">23</div></div>
         <div class="what">
           <h3 class="title">Cape Philharmonic</h3>
+          <p class="org">Ann-Maree</p>
           <p class="venue">Maynardville Open Air Theatre</p>
+        </div>
+      </li>
+      <li class="mtg cat-culture">
+        <div class="when"><div class="day-line">Feb, Fri</div><div class="date-num">12</div></div>
+        <div class="what">
+          <h3 class="title">Swan Lake</h3>
+          <p class="org">Ann-Maree</p>
+          <p class="venue">Artscape</p>
         </div>
       </li>
     </ul>
@@ -532,7 +552,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
     </ul>
   </main>
 
-  <footer>Last updated 1 December 2026. Books and venues for the later months will be added as they are chosen.</footer>
+  <footer>Last updated 7 December 2026. Books and venues for the later months will be added as they are chosen.</footer>
 </div>
 
 <script>
