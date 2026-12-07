@@ -25,6 +25,7 @@
   --emezi: #1d57b8; --emezi-bg: #e3ecfa; --emezi-line: #aac4ec;
   --culture: #c2410c; --culture-bg: #ffe6d9; --culture-line: #f4b496;
   --dinner: #55700a; --dinner-bg: #eef4d2; --dinner-line: #cbdc8f;
+  --narnia: #8a2c9e; --narnia-bg: #f4e5f8; --narnia-line: #d9b0e6;
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -51,6 +52,7 @@
     --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
     --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
     --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
+    --narnia: #dca3f0; --narnia-bg: #2a1533; --narnia-line: #5c2f6e;
     color-scheme: dark;
   }
 }
@@ -76,6 +78,7 @@
   --emezi: #7fb0ff; --emezi-bg: #14263f; --emezi-line: #2b4a78;
   --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
   --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
+  --narnia: #dca3f0; --narnia-bg: #2a1533; --narnia-line: #5c2f6e;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -153,6 +156,7 @@ ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: col
 .cat-emezi { --cat: var(--emezi); --cat-bg: var(--emezi-bg); --cat-line: var(--emezi-line); --cat-label: "Emezi side quest"; }
 .cat-culture { --cat: var(--culture); --cat-bg: var(--culture-bg); --cat-line: var(--culture-line); --cat-label: "Culture Club"; }
 .cat-dinner { --cat: var(--dinner); --cat-bg: var(--dinner-bg); --cat-line: var(--dinner-line); --cat-label: "Dinner club"; }
+.cat-narnia { --cat: var(--narnia); --cat-bg: var(--narnia-bg); --cat-line: var(--narnia-line); --cat-label: "Narnia side quest"; }
 .mtg[class*="cat-"] .what::before {
   content: var(--cat-label); display: inline-block; margin: 0 6px 6px 0; padding: 1px 6px;
   border-radius: 4px; background: var(--cat); color: var(--on-cat);
@@ -187,6 +191,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
       <span class="key cat-festival">Festivals</span>
       <span class="key cat-leguin">Le Guin side quest</span>
       <span class="key cat-emezi">Emezi side quest</span>
+      <span class="key cat-narnia">Narnia side quest</span>
       <span class="key cat-culture">Culture Club</span>
       <span class="key cat-dinner">Dinner club</span>
       <span class="key cat-other">Other events</span>
@@ -254,6 +259,17 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="host">Ashleigh</p>
           <p class="venue tbc">To be confirmed</p>
           <p class="note">Either 27 February or 13 March. Date to be confirmed.</p>
+        </div>
+      </li>
+      <li class="mtg potential cat-narnia">
+        <div class="when"><div class="day-line">Feb</div><div class="date-num">TBC</div></div>
+        <div class="what">
+          <span class="badge potential">Potential date</span>
+          <h3 class="title">The Voyage of the Dawn Treader</h3>
+          <p class="author">C.S. Lewis</p>
+          <p class="org">Ann-Maree</p>
+          <p class="venue tbc">To be confirmed</p>
+          <p class="note">Reading through the Chronicles of Narnia series. Potentially in February, when The Magician's Nephew film is released.</p>
         </div>
       </li>
     </ul>
@@ -331,7 +347,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="author">Karl Marx and James Baldwin</p>
           <p class="host">Gabi</p>
           <p class="venue tbc">To be confirmed</p>
-          <p class="note">Combined read, date to be confirmed in May. Poential bookbinding session, inspired by Emma.</p>
+          <p class="note">Combined read, date to be confirmed in May. Includes a bookbinding session, with Emma inspiring the bookbinding.</p>
         </div>
       </li>
       <li class="mtg festival cat-festival" data-end="2027-05-16">
@@ -496,6 +512,15 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="author">Akwaeke Emezi</p>
           <p class="host">Ann-Maree</p>
           <p class="note">WhatsApp group: World Benders. We will read through a significant chunk of Akwaeke Emezi's work, with further dates to follow. First meeting potentially Saturday afternoon, 10 April, at Ann's home.</p>
+        </div>
+      </li>
+      <li class="mtg potential cat-narnia">
+        <div class="what">
+          <span class="badge potential">Potential February</span>
+          <h3 class="title">The Voyage of the Dawn Treader</h3>
+          <p class="author">C.S. Lewis</p>
+          <p class="org">Ann-Maree</p>
+          <p class="note">Reading through the Chronicles of Narnia series. Potentially in February, when The Magician's Nephew film is released.</p>
         </div>
       </li>
     </ul>
