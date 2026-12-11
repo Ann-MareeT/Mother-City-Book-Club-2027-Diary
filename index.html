@@ -26,6 +26,7 @@
   --culture: #c2410c; --culture-bg: #ffe6d9; --culture-line: #f4b496;
   --dinner: #55700a; --dinner-bg: #eef4d2; --dinner-line: #cbdc8f;
   --narnia: #8a2c9e; --narnia-bg: #f4e5f8; --narnia-line: #d9b0e6;
+  --powers: #7b4b2a; --powers-bg: #f3e8df; --powers-line: #d8bfa9;
   --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -53,6 +54,7 @@
     --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
     --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
     --narnia: #dca3f0; --narnia-bg: #2a1533; --narnia-line: #5c2f6e;
+    --powers: #d9a47f; --powers-bg: #2e1f15; --powers-line: #5a4030;
     color-scheme: dark;
   }
 }
@@ -79,6 +81,7 @@
   --culture: #ff9466; --culture-bg: #3a1a0f; --culture-line: #75381f;
   --dinner: #c3e04f; --dinner-bg: #262e0c; --dinner-line: #4f5f1c;
   --narnia: #dca3f0; --narnia-bg: #2a1533; --narnia-line: #5c2f6e;
+  --powers: #d9a47f; --powers-bg: #2e1f15; --powers-line: #5a4030;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -157,6 +160,7 @@ ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: col
 .cat-culture { --cat: var(--culture); --cat-bg: var(--culture-bg); --cat-line: var(--culture-line); --cat-label: "Culture Club"; }
 .cat-dinner { --cat: var(--dinner); --cat-bg: var(--dinner-bg); --cat-line: var(--dinner-line); --cat-label: "Dinner club"; }
 .cat-narnia { --cat: var(--narnia); --cat-bg: var(--narnia-bg); --cat-line: var(--narnia-line); --cat-label: "Narnia side quest"; }
+.cat-powers { --cat: var(--powers); --cat-bg: var(--powers-bg); --cat-line: var(--powers-line); --cat-label: "Powers side quest"; }
 .mtg[class*="cat-"] .what::before {
   content: var(--cat-label); display: inline-block; margin: 0 6px 6px 0; padding: 1px 6px;
   border-radius: 4px; background: var(--cat); color: var(--on-cat);
@@ -192,6 +196,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
       <span class="key cat-leguin">Le Guin side quest</span>
       <span class="key cat-emezi">Emezi side quest</span>
       <span class="key cat-narnia">Narnia side quest</span>
+      <span class="key cat-powers">Powers side quest</span>
       <span class="key cat-culture">Culture Club</span>
       <span class="key cat-dinner">Dinner club</span>
       <span class="key cat-other">Other events</span>
@@ -268,7 +273,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <h3 class="title">The Voyage of the Dawn Treader</h3>
           <p class="author">C.S. Lewis</p>
           <p class="org">Ann-Maree</p>
-          <p class="venue tbc"> Post film venue/ Ann's home</p>
+          <p class="venue tbc">Post film venue/ Ann's home</p>
           <p class="note">Reading through the Chronicles of Narnia series. Potentially in February, when The Magician's Nephew film is released.</p>
         </div>
       </li>
@@ -326,6 +331,17 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="note">First meeting of the Akwaeke Emezi side quest. Date to be confirmed. Book to be announced.</p>
         </div>
       </li>
+      <li class="mtg potential cat-powers" data-end="2027-04-17">
+        <div class="when"><div class="day-line">Sat</div><div class="date-num">17</div></div>
+        <div class="what">
+          <span class="badge potential">Tentative</span>
+          <h3 class="title">Playground</h3>
+          <p class="author">Richard Powers</p>
+          <p class="host">Erna</p>
+          <p class="venue tbc">Potentially Ohana, Kalk Bay</p>
+          <p class="note">Richard Powers side quest.</p>
+        </div>
+      </li>
     </ul>
 
     <h2>May</h2>
@@ -339,15 +355,15 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="venue tbc">To be confirmed</p>
         </div>
       </li>
-      <li class="mtg potential cat-nonfic">
-        <div class="when"><div class="day-line">May</div><div class="date-num">TBC</div></div>
+      <li class="mtg potential cat-nonfic" data-end="2027-05-08">
+        <div class="when"><div class="day-line">Sat</div><div class="date-num">8</div></div>
         <div class="what">
-          <span class="badge potential">Date tbc</span>
+          <span class="badge potential">Tentative</span>
           <h3 class="title">The Communist Manifesto and James Baldwin non-fiction</h3>
           <p class="author">Karl Marx and James Baldwin</p>
           <p class="host">Gabi</p>
-          <p class="venue tbc">To be confirmed</p>
-          <p class="note">Combined read, date to be confirmed in May. Includes a bookbinding session, with Emma inspiring the bookbinding.</p>
+          <p class="venue">Ann's home</p>
+          <p class="note">Combined read, tentatively Saturday 8 May. Includes a bookbinding session, with Emma inspiring the bookbinding.</p>
         </div>
       </li>
       <li class="mtg festival cat-festival" data-end="2027-05-16">
@@ -471,11 +487,11 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
     <ul>
       <li class="mtg potential cat-nonfic">
         <div class="what">
-          <span class="badge potential">Likely May</span>
+          <span class="badge potential">Tentative</span>
           <h3 class="title">The Communist Manifesto and James Baldwin non-fiction</h3>
           <p class="author">Karl Marx and James Baldwin</p>
           <p class="host">Gabi</p>
-          <p class="note">Combined read, likely in May. Date to be confirmed. Includes a bookbinding session, with Emma inspiring the bookbinding.</p>
+          <p class="note">Combined read, tentatively Saturday 8 May at Ann's home. Includes a bookbinding session, with Emma inspiring the bookbinding.</p>
         </div>
       </li>
       <li class="mtg potential cat-nonfic">
@@ -520,6 +536,15 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
           <p class="author">C.S. Lewis</p>
           <p class="org">Ann-Maree</p>
           <p class="note">Reading through the Chronicles of Narnia series. Potentially in February, when The Magician's Nephew film is released.</p>
+        </div>
+      </li>
+      <li class="mtg potential cat-powers">
+        <div class="what">
+          <span class="badge potential">Tentative</span>
+          <h3 class="title">Playground</h3>
+          <p class="author">Richard Powers</p>
+          <p class="host">Erna</p>
+          <p class="note">Richard Powers side quest. Tentatively Saturday 17 April, potentially at Ohana, Kalk Bay.</p>
         </div>
       </li>
     </ul>
@@ -608,7 +633,7 @@ footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
     </ul>
   </main>
 
-  <footer>Last updated 7 December 2026. Books and venues for the later months will be added as they are chosen.</footer>
+  <footer>Last updated 11 December 2026. Books and venues for the later months will be added as they are chosen.</footer>
 </div>
 
 <script>
